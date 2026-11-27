@@ -1,0 +1,1 @@
+Temporary file created only to enable the About section editor. It will be deleted right after the repository About (description, website, topics) is set.
